@@ -1,77 +1,85 @@
-# CakePHP specific files #
-##########################
+# CakePHP runtime / generated files
 /config/app_local.php
 /config/.env
 /logs/*
 /tmp/*
 /vendor/*
+/composer.phar
 
+/app/tmp/*
+/app/logs/*
+/app/Vendor/*
+/plugins/*
 
-/app/tmp/
-/app/logs/
-/app/Vendor/
+# Uploaded/generated public files
+/webroot/files/*
+/webroot/file_storage/*
+/webroot/uploads/*
+/webroot/img/uploads/*
+/webroot/buups/*
+/webroot/plugins/*
+/files/*
 
-/webroot/files/
-/webroot/buups/
-/webroot/file_storage/
-/webroot/uploads/
-/webroot/img/uploads/
-/files/
-/plugins/
+# Local secrets / legacy config
+/.env
 .env
-config/app_local.php
 app/Config/database.php
 app/Config/email.php
 
+# Dumps, archives, backups
 *.log
 *.sql
 *.zip
 *.tar
 *.tar.gz
 *.bak
+*~
 ~*
 
-# OS generated files #
-######################
+# OS generated files
 .DS_Store
 .DS_Store?
 ._*
 .Spotlight-V100
 .Trashes
-# Icon must end with two \r
 Icon
 ehthumbs.db
 Thumbs.db
 .directory
 
-# Tool specific files #
-#######################
-# PHPUnit
+# Tool specific files
 .phpunit.cache
 tests.sqlite
+
 # vim
-*~
 *.swp
 *.swo
+
 # sublime text & textmate
 *.sublime-*
 *.stTheme.cache
 *.tmlanguage.cache
 *.tmPreferences.cache
+
 # Eclipse
 .settings/*
-# JetBrains, aka PHPStorm, IntelliJ IDEA
+
+# JetBrains
 .idea/*
+
 # NetBeans
 nbproject/*
+
 # Visual Studio Code
-.vscode
+.vscode/
+
 # nova
-.nova
-# Sass preprocessor
+.nova/
+
+# Sass
 .sass-cache/
-# node
+
+# node/yarn
 /node_modules/*
-# yarn
 yarn-debug.log
 yarn-error.log
